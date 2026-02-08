@@ -1,0 +1,8 @@
+services:
+  postfix:
+    build: .
+    container_name: postfix
+    ports:
+      - "25:25"
+    command: ["/usr/sbin/postfix", "start-fg"]
+    restart: unless-stopped
